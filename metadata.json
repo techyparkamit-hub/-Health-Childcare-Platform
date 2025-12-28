@@ -1,0 +1,8 @@
+{
+  "name": "CareLink AI - Unified Health & Childcare Platform",
+  "description": "A revolutionary cross-sector care management platform bridging medical home health and childcare through AI-driven scheduling, unified dashboards, and professional clinical-warmth design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
